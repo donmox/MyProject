@@ -1,3 +1,5 @@
+import aeroadCfr from './assets/aeroad-cfr.png'
+
 const TARGET_DATE = new Date(2028, 8, 15) // September 15, 2028
 
 function daysUntil(target: Date): number {
@@ -18,9 +20,8 @@ function App() {
 
   return (
     <div className="flex min-h-screen flex-col items-center justify-center gap-4 bg-black px-4 text-center font-bold text-white">
-      <h1 className="text-lg tracking-wide uppercase">
-        The Retirement Countdown
-      </h1>
+      <img src={aeroadCfr} alt="Canyon Aeroad CFR" className="w-64 sm:w-80" />
+      <h1 className="text-lg tracking-wide uppercase">RETIREMENT COUNTDOWN</h1>
       <p className="text-7xl tabular-nums sm:text-8xl">
         {days.toLocaleString()}
       </p>
